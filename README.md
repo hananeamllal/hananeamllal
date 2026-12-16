@@ -1,9 +1,13 @@
+<div align="center">
+
 # Hi, I'm Hanane Amllal 👋
 
 **MSc in Financial Services Management Student at Hochschule Kaiserslautern · Working Student Controller at Energy 4 U**
 
 *Working with **Power BI · Power Automate · SAP (FI/MM/SD) · Excel & VBA***  
 Co-author of *Réussir l'Audit* · Process Automation · Financial Controlling · Based in Zweibrücken, Germany
+
+</div>
 
 ---
 
@@ -51,7 +55,7 @@ My work spans **financial controlling, management reporting, KPI dashboards, and
 
 ## Contact
 
-- **LinkedIn:** `linkedin.com/in/your-handle`
-- **Email:** `your.email@example.com`
-- **Portfolio:** `https://your-name.vercel.app`
+- **LinkedIn:** [linkedin.com/in/your-handle](https://www.linkedin.com/in/your-handle)
+- **Email:** [your.email@example.com](mailto:your.email@example.com)
+- **Portfolio:** [your-name.vercel.app](https://your-name.vercel.app)
 - **Location:** Zweibrücken, Germany
