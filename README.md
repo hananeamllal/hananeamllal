@@ -53,9 +53,4 @@ My work spans **financial controlling, management reporting, KPI dashboards, and
 
 ---
 
-## Contact
 
-- **LinkedIn:** [linkedin.com/in/your-handle](https://www.linkedin.com/in/your-handle)
-- **Email:** [your.email@example.com](mailto:your.email@example.com)
-- **Portfolio:** [your-name.vercel.app](https://your-name.vercel.app)
-- **Location:** Zweibrücken, Germany
